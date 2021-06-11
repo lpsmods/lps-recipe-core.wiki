@@ -1,22 +1,22 @@
 # [LPS Rcore API Wiki](https://github.com/legopitstop/LPS-Recipe-API-Datapack/wiki "Go to `Home` page")
 
-**Current developers**
+### Current developers
 - [Legopitstop]() (main dev)
 
-**Version**
+### Version
 - [`v2.6.0`](https://github.com/legopitstop/LPS-Recipe-API-Datapack/CHANGELOG.md)
 
-**Supported MC Version**
+### Supported MC Version
 - [`1.16.5`](https://minecraft.fandom.com/wiki/Java_Edition_1.16.5)
 
-**Mod ID**
+### Mod ID
 - `rcore`
 - `rcore_recipes` (mainly for other packs to use.)
 
-**Mod UUID**
+### Mod UUID
 This datapack uses legopitstop's datapack registering API
 - `UUID`
 
-**License**
+### License
 
 [Legopitstop's Common License](https://github.com/legopitstop/LPS-Recipe-API-Datapack/blob/main/LICENSE.md)
