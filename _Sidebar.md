@@ -13,9 +13,11 @@
 - `rcore`
 - `rcore_recipes` (mainly for other packs to use.)
 
-### Mod UUID
+### Registering API
 This datapack uses legopitstop's datapack registering API
-- `UUID`
+- uuid: `UUID`
+- has_config: `null`
+- multiplayer_tested: `no`
 
 ### License
 
