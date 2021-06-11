@@ -1,2 +1,3 @@
-# Welcome to the LPS-Recipe-API-Datapack wiki!
-This wiki will help you in making this datapack work with yours.
+Documentation coming soon!
+
+We are currently working on changing up the entire API system. Hopefully, it will be released soon!
