@@ -4,7 +4,7 @@
 - [Legopitstop]() (main dev)
 
 **Version**
-- [`3.1`](https://github.com/legopitstop/LPS-Recipe-API-Datapack/CHANGELOG.md)
+- [`v2.6.0`](https://github.com/legopitstop/LPS-Recipe-API-Datapack/CHANGELOG.md)
 
 **Supported MC Version**
 - [`1.16.5`](https://minecraft.fandom.com/wiki/Java_Edition_1.16.5)
