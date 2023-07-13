@@ -51,3 +51,21 @@ from Entity
 ```mcfunction
 execute as @e[type=marker, tag=crafting_table, limit=1] at @s run data get entity @s data.last_recipe
 ```
+
+## Get Total Tables
+Returns the total number of registered tables.
+```mcfunction
+scoreboard players get #Tables rcore.util
+```
+
+## Get Total Recipe Types
+Returns the total number of registered recipe types.
+```mcfunction
+scoreboard players get #RecipeTypes rcore.util
+```
+
+## Get Total Recipes
+Returns the total number of registered recipes.
+```mcfunction
+scoreboard players get #Recipes rcore.util
+```
