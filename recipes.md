@@ -10,9 +10,9 @@ Recipes are stored in `rcore:register recipes`.
 ## NBT Schema
 |Name|Type|Description|
 |--|--|--|
-|tags|Array[String]| All tables that this recipe should work for|
-|id|String|ID of the recipe|
-|type|[RecipeType](recipe_types)|The type of recipe.|
+|id|String|ID of the recipe. should be unique between recipes|
+|tags|Array[String]| List of table tags that this recipe should work for|
+|type|[RecipeType](recipe_types)|`shaped` All items need to be in these exact slots. `shapeless` - Any item in this table|
 
 ## Example
 Shapeless recipe
