@@ -12,4 +12,6 @@
 - [utils](utils) 
   - [Drop Table](utils#drop-table)
   - [Create Table](utils#create-table)
+  - [Destroy Table](utils#destroy-table)
+  - [Execute Recipes](utils#execute-recipes)
   - [Get Last Recipe](utils#get-last-recipe)
