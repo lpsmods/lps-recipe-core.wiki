@@ -9,4 +9,7 @@
   - [shaped](recipe_types#shaped)
 - [tables](tables)
   - [Create](tables#create)
-- [utils](utils)
+- [utils](utils) 
+  - [Drop Table](utils#drop-table)
+  - [Create Table](utils#create-table)
+  - [Get Last Recipe](utils#get-last-recipe)
