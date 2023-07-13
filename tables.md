@@ -2,7 +2,7 @@ Create your own crafting table using LPS Rcore API.
 
 Tables are stored in `rcore:register tables`.
 
-1. Create a MCFRUNCTION file in your datapack called tables.mcfunction. This file can be located under any namespace.
+1. Create a MCFUNCTION file in your datapack called tables.mcfunction. This file can be located under any namespace.
 2. Now using the [NBT Schema](#nbt-schema) and [examples](#example) from below you can add all your tables to the created tables.mcfunction.
 3. You now need to create a function tag located data/rcore/tags/functions/register_tables.json and enter the path to your tables function.
 4. Now in-game run /reload to reload your datapack. Then run /function rcore:reload to reload all tables.
