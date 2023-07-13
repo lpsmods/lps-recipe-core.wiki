@@ -24,3 +24,6 @@ Shaped recipe
 ```mcfunction
 data modify storage rcore:register recipes append value {tags: ['example'], id: 'my_shaped_recipe', type: 'shaped', pattern: ["d  ", " d ", "  s"], keys: {d: {id: "minecraft:diamond"}, s: {id: "minecraft:stick"}}, result: {id: "minecraft:diamond_sword"}}
 ```
+
+## Minecraft Recipes
+To register a Minecraft recipe (Recipe hidden behind a settings toggle.) follow all the steps above but instead of adding the recipes function in `register_recipes.json` you add it to `register_minecraft_recipes.json` in the same folder.
