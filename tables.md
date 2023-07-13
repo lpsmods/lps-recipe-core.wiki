@@ -7,6 +7,13 @@ Tables are stored in `rcore:register tables`.
 3. You now need to create a function tag located data/rcore/tags/functions/register_tables.json and enter the path to your tables function.
 4. Now in-game run /reload to reload your datapack. Then run /function rcore:reload to reload all tables.
 
+## Obtaining
+To obtain your table using commands use the following commands in a MCFUNCTION file. Make sure to replace "example:my_table" with the ID of your table.
+```mcfunction
+data modify storage rcore:register find set value "example:my_table"
+function rcore:crafting_table/drop
+```
+
 ## NBT Schema
 |Name|Type|Description|
 |--|--|--|
