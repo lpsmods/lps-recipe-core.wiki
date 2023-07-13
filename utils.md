@@ -24,7 +24,7 @@ Sets the table block at the target location from Entity.
 execute as @e[type=marker, tag=crafting_table, limit=1] at @s run function rcore:crafting_table/create
 ```
 
-## Get Last Crafted Recipes
+## Get Last Recipe
 Returns a String which is the ID of the last crafted recipe.
 ```mcfunction
 execute as @e[type=marker, tag=crafting_table, limit=1] at @s run data get entity @s data.last_recipe
