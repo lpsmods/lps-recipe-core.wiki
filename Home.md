@@ -4,3 +4,4 @@ We are currently working on changing up the entire API system. Hopefully, it wil
 - [recipes](recipes)
 - [recipe_types](recipe_types)
 - [tables](tables)
+- [utils](utils)
