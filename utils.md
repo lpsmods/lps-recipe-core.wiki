@@ -70,7 +70,7 @@ Returns the total number of registered recipes.
 scoreboard players get #Recipes rcore.util
 ```
 
-## Target Result Items
+## Select Result Items
 Select the result item. Replace RECIPE_ID with the ID of the recipe that the item came from. `tag` selector cannot have `:` which is why we use the `nbt` selector instead.
 ```mcfunction
 execute as @e[type=item, tag=crafted_result, nbt={Tags: ["RECIPE_ID"]}] at @s run ...
@@ -79,7 +79,7 @@ execute as @e[type=item, tag=crafted_result, nbt={Tags: ["RECIPE_ID"]}] at @s ru
 execute as @e[type=item, tag=crafted_result, nbt={Tags: ["minecraft:stone_axe"]}] at @s run say CRAFTED STONE AXE
 ```
 
-## Target Table
+## Select Table
 Select the result item. Replace TABLE_ID with the ID of the table. `tag` selector cannot have `:` which is why we use the `nbt` selector instead.
 ```mcfunction
 execute as @e[type=marker, tag=crafting_table, nbt={Tags: ["TABLE_ID"]}] at @s run ...
