@@ -16,3 +16,8 @@
   - [Destroy Table](utils#destroy-table)
   - [Execute Recipes](utils#execute-recipes)
   - [Get Last Recipe](utils#get-last-recipe)
+  - [Get Total Tables](utils#get-total-tables)
+  - [Get Total Recipe Types](utils#get-total-recipe-types)
+  - [Get Total Recipes](utils#get-total-recipes)
+  - [Select Result Items](utils#select-result-items)
+  - [Select Table](utils#select-table)
