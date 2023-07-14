@@ -1,6 +1,6 @@
 # [LPS Rcore API Wiki](https://github.com/legopitstop/LPS-Recipe-API-Datapack/wiki "Go to `Home` page")
 
-- [crafting_table (Marker Entity)](crafting_table)
+- [crafting_table (Entity)](crafting_table)
 - [recipes](recipes)
   - [Create](recipes#create)
   - [Minecraft recipes](recipes#minecraft-recipes)
