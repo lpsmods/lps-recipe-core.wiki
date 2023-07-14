@@ -69,3 +69,21 @@ Returns the total number of registered recipes.
 ```mcfunction
 scoreboard players get #Recipes rcore.util
 ```
+
+## Target Result Items
+Select the result item. Replace RECIPE_ID with the ID of the recipe that the item came from.
+```mcfunction
+execute as @e[type=item, tag=crafted_result, tag=RECIPE_ID] at @s run ...
+
+# Example
+execute as @e[type=item, tag=crafted_result, tag=stone_axe] at @s run say CRAFTED STONE AXE
+```
+
+## Target Table
+Select the result item. Replace TABLE_ID with the ID of the table.
+```mcfunction
+execute as @e[type=marker, tag=crafting_table, tag=TABLE_ID] at @s run ...
+
+# Example
+execute as @e[type=marker, tag=crafting_table, tag="rcore:custom_crafting_table"] at @s run setblock ~ ~1 ~ diamond_block
+```
