@@ -7,7 +7,7 @@ The marker entity is the primary target entity for the crafting table which stor
 ### Tags
 |Name|Description|
 |--|--|
-|`crafting_table`|Used to identify all crafting tables.|
+|`rcore_crafting_table`|Used to identify all crafting tables.|
 |TABLE_ID|ID of the crafting table used to identify this table|
 
 ### NBT
