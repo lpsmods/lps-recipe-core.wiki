@@ -11,7 +11,7 @@ function rcore:crafting_table/drop
 
 from Entity
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, limit=1] at @s run function rcore:crafting_table/drop
+execute as @e[type=marker, tag=rcore_crafting_table, limit=1] at @s run function rcore:crafting_table/drop
 ```
 
 ## Create Table
@@ -25,7 +25,7 @@ function rcore:crafting_table/create
 
 from Entity
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, limit=1] at @s run function rcore:crafting_table/create
+execute as @e[type=marker, tag=rcore_crafting_table, limit=1] at @s run function rcore:crafting_table/create
 ```
 
 ## Destroy Table
@@ -33,7 +33,7 @@ Removes this table and drops itself.
 
 from Entity
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, limit=1] at @s run function rcore:crafting_table/destroy
+execute as @e[type=marker, tag=rcore_crafting_table, limit=1] at @s run function rcore:crafting_table/destroy
 ```
 
 ## Execute Recipes
@@ -41,7 +41,7 @@ Checks if the table matches any recipes. If it does match a recipe drop the resu
 
 from Entity
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, limit=1] at @s run function rcore:recipes/execute
+execute as @e[type=marker, tag=rcore_crafting_table, limit=1] at @s run function rcore:recipes/execute
 ```
 
 ## Get Last Recipe
@@ -49,7 +49,7 @@ Returns a String which is the ID of the last crafted recipe.
 
 from Entity
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, limit=1] at @s run data get entity @s data.last_recipe
+execute as @e[type=marker, tag=rcore_crafting_table, limit=1] at @s run data get entity @s data.last_recipe
 ```
 
 ## Get Total Tables
@@ -84,8 +84,8 @@ execute as @e[type=item, tag=crafted_result, nbt={Tags: ["minecraft:stone_axe"]}
 Select the result item. Replace TABLE_ID with the ID of the table.
 > `tag` selector cannot have `:` which is why we use the `nbt` selector instead.
 ```mcfunction
-execute as @e[type=marker, tag=crafting_table, nbt={Tags: ["TABLE_ID"]}] at @s run ...
+execute as @e[type=marker, tag=rcore_crafting_table, nbt={Tags: ["TABLE_ID"]}] at @s run ...
 
 # Example
-execute as @e[type=marker, tag=crafting_table, nbt={Tags: ["rcore:custom_crafting_table"]}] at @s run setblock ~ ~1 ~ diamond_block
+execute as @e[type=marker, tag=rcore_crafting_table, nbt={Tags: ["rcore:custom_crafting_table"]}] at @s run setblock ~ ~1 ~ diamond_block
 ```
