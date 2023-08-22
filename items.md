@@ -13,34 +13,14 @@ items are stored in `rcore:register items`.
 |Name|Type|Description|Example|
 |--|--|--|--|
 |`id`|String|custom ID of the item. Should be unique between items and shouldn't use the "minecraft" namespace.||
-|`type`|[Type](#Types)|The type of item this is|`item`|
+|`type`|[Item Type](item_types)|`item` - A normal item<br>`loot_table` - A loot table item|`item`|
 
-### Types
-#### Item
-Additional properties for type=item
-|Name|Type|Description|
-|--|--|--|
-|`Item`|[Item](#item)| Data for the real item.|
-
-#### Loot Table
-Additional properties for type=loot_table
-|Name|Type|Description|Example|
-|--|--|--|--|
-|`table`|String| The loot table to use|`minecraft:chests/simple_dungeon`|
-
-### Item
-Common NBT for all items
-|Name|Type|Description|Example|
-|--|--|--|--|
-|`id`|String|The Minecraft ID of the item|`minecraft:paper`|
-|`tag`|Object| NBT data for the item.|`{CustomModelData: 5}`|
-
-## Examples
+## Example
 Item
 ```mcfunction
 data modify storage rcore:register items append value {id: "example:my_item", type: "item", Item: {id: "minecraft:paper", tag: {CustomModelData:5,display:{Name:'{"translate":"item.example.my_item","italic": false}'}} }}
 ```
-Loot Table
+Loot Table Item
 ```mcfunction
 data modify storage rcore:register items append value {id: "example:my_loot", type: "loot_table", table: "minecraft:chests/simple_dungeon"}
 ```
