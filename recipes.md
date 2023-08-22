@@ -4,7 +4,7 @@ Recipes are stored in `rcore:register recipes`.
 
 ## Create
 
-1. Create a MCFUNCTION file in your datapack called `recipes.mcfunction`. This file can be located under any namespace.
+1. Create a MCFUNCTION file in your datapack called `recipes.mcfunction`. This file can be located anywhere in your datapack.
 2. Now using the [NBT Schema](#nbt-schema) and [examples](#example) from below you can add all your recipes to the created recipes.mcfunction.
 3. You now need to create a function tag located `data/rcore/tags/functions/register_recipes.json` and enter the path to your recipes function.
 4. Now in-game run `/reload` to reload your datapack. Then run `/function rcore:reload` to reload all recipes
@@ -12,9 +12,9 @@ Recipes are stored in `rcore:register recipes`.
 ## NBT Schema
 |Name|Type|Description|
 |--|--|--|
-|id|String|ID of the recipe. should be unique between recipes|
-|tags|Array[String]| List of table tags that this recipe should work for|
-|type|[RecipeType](recipe_types)|`shaped` All items need to be in these exact slots. `shapeless` - Any item in this table|
+|`id`|String|ID of the recipe. should be unique between recipes|
+|`tags`|Array[String]| List of table tags that this recipe should work for|
+|`type`|[RecipeType](recipe_types)|`shaped` All items need to be in these exact slots. `shapeless` - Any item in this table|
 
 ## Example
 Shapeless recipe
