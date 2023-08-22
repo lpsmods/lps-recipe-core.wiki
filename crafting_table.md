@@ -18,11 +18,11 @@ The Marker entity contains custom NBT data stored in the `data` field. These fie
 |`id`|String|ID of the crafting table|
 |`tags`|Array[String]|List of recipe tags that this table uses|
 |`last_recipe`|String|The last recipe that was crafted. default: `null`|
-|`format`|String|Format version of this table. Used for upgrading tables in the future. default: `1`|
+|`format`|Integer|Format version of this table. Used for upgrading tables in the future. default: `1`|
 
 ## Item Display
 
-Used to display the custom block model using CustomModelData
+Used to display the custom block model using `CustomModelData`
 
 ### Tags
 |Name|Description|
