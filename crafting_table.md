@@ -8,7 +8,7 @@ The marker entity is the primary target entity for the crafting table which stor
 |Name|Description|
 |--|--|
 |`rcore_crafting_table`|Used to identify all crafting tables.|
-|TABLE_ID|ID of the crafting table used to identify this table|
+|TABLE_ID|ID of the crafting table used to identify this table. Example `rcore:custom_crafting_table`|
 
 ### NBT
 The Marker entity contains custom NBT data stored in the `data` field. These fields are readonly and should NOT be modified.
@@ -27,7 +27,7 @@ Used to display the custom block model using CustomModelData
 |Name|Description|
 |--|--|
 |`rcore_display`|Used to identify all item displays.|
-|TABLE_ID|ID of the table that this display belongs to.|
+|TABLE_ID|ID of the table that this display belongs to. Example `rcore:custom_crafting_table`|
 
 ### NBT
 The `item.tag` field is populated from the `nbt` field in the table registry.
