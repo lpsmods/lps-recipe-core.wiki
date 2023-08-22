@@ -40,7 +40,7 @@ Represents a loot table item
 |`table`|String| The loot table to use|`minecraft:chests/simple_dungeon`|
 
 #### Example
-> NOTE: This is an expanded view of the recipe and should be on one line.
+> NOTE: This is an expanded view of the item and should be on one line.
 ```snbt
 {
   id: "example:my_loot_item",
@@ -53,7 +53,7 @@ Represents a loot table item
 
 1. Create a MCFUNCTION file in your datapack called `item_types.mcfunction`. This file can be located anywhere in your datapack.
 2. Now using the [NBT Schema](item_types#nbt-schema) and [examples](item_types#example) from below you can add all your item types to the created item_types.mcfunction.
-3. You now need to create a function tag located `data/rcore/tags/functions/register_item_types.json` and enter the path to your recipe types function.
+3. You now need to create a function tag located `data/rcore/tags/functions/register_item_types.json` and enter the path to your item types function.
 4. Now in-game run `/reload` to reload your datapack. Then run `/function rcore:reload` to reload all item types
 
 ### NBT Schema
